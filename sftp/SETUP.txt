@@ -2,8 +2,8 @@ Zonely - SFTPGo setup
 
 1. Set the site domain in setup.json. Extract the package outside the web root.
 2. Run Setup-Windows.cmd on Windows or bash setup-linux.sh on Linux.
-3. Enter the absolute path to the shared .premium2/sftp folder. PHP and SFTPGo
-   must have access to the same files. Only share the SFTP workspace.
+3. Enter the absolute path to the shared sftp folder. PHP and SFTPGo
+   must have access to the same files. Share only the sftp directory under the private storage root.
 4. Once setup finishes, open connection/sftpgo.json. As the site owner, go
    to /admin/templates, open SFTPGo, enter the api_key, test and save.
    The SFTP service listens on port 2022. The management API listens on

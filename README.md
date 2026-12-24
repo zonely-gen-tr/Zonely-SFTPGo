@@ -8,7 +8,7 @@ Give collaborators access to the template workspace. The installer prepares SFTP
 
 Use Docker Engine with Compose v2 on Linux or Docker Desktop in Linux container mode on Windows 10 or 11. On Windows Server, run the Linux installer inside a Linux VM.
 
-Make the same `.premium2/sftp` directory available to PHP and the SFTPGo host. Use the absolute path when prompted. Share only the workspace. The SFTP port is 2022 and the management API binds to 127.0.0.1 on port 18089. See the [mount instructions](sftp/SETUP.txt).
+Make the same private `sftp` directory available to PHP and the SFTPGo host. Use the absolute path when prompted. Share only the workspace. The SFTP port is 2022 and the management API binds to 127.0.0.1 on port 18089. See the [mount instructions](sftp/SETUP.txt).
 
 ## Installation
 
