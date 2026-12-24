@@ -1,0 +1,2 @@
+eb0c798c7d1475cb1137bd8499fb6b91dfb83ccf60ecc6997dcc31e4f3140070  Zonely-SFTPGo-Linux.zip
+4c58c8d299bbbf2b1937f00e887a3f3a0efc716d20a33fcd80e008a3d7dee550  Zonely-SFTPGo-Windows.zip

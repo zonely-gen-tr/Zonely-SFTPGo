@@ -1,0 +1,24 @@
+Zonely - SFTPGo setup
+
+1. Set the site domain in setup.json. Extract the package outside the web root.
+2. Run Setup-Windows.cmd on Windows or bash setup-linux.sh on Linux.
+3. Enter the absolute path to the shared .premium2/sftp folder. PHP and SFTPGo
+   must have access to the same files. Only share the SFTP workspace.
+4. Once setup finishes, open connection/sftpgo.json. As the site owner, go
+   to /admin/templates, open SFTPGo, enter the api_key, test and save.
+   The SFTP service listens on port 2022. The management API listens on
+   127.0.0.1:18089. Keep it private. A remote host needs a private connection
+   and a shared filesystem. Keep connection/sftpgo.json and services.env private.
+
+Team access
+
+Ask each teammate for their Ed25519 public key. The private key stays on
+their device. Choose a time limit and read or edit access. List one active
+theme file per line, for example Pages/Main/main.home.tpl or Styles/theme.tpl.
+Check the server fingerprint on first connection. SFTP file names use two
+hyphens in place of a directory separator.
+
+Review proposed changes in the admin panel before publishing. Review each
+new revision separately. Back up pending edits before revoking access.
+Remove SFTP access when a teammate leaves. If the API is unavailable, check
+that the account has been disabled in SFTPGo before closing the task.
